@@ -3,64 +3,159 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Savor the Moment – Unforgettable Flavors Await</title>
+    <title>Alimentari Bucchi</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&display=swap" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
-        :root { --primary-color: #C0392B; --font-family: 'Playfair Display', serif; }
-        body { font-family: var(--font-family); }
-        .bg-primary { background-color: var(--primary-color); }
+        body {
+            font-family: 'Lora', serif;
+            color: #333;
+        }
+        .primary-bg {
+            background-color: #A52A2A;
+        }
+        .primary-text {
+            color: #A52A2A;
+        }
+        .primary-border {
+            border-color: #A52A2A;
+        }
+        .hover-primary-bg:hover {
+            background-color: #8B2323;
+        }
     </style>
 </head>
-<body id="main-body" class="bg-gray-50 font-sans">
-    <header class="bg-white shadow-sm">
-        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
-            <div class="flex items-center space-x-4">
-                <img src="https://maps.google.com/maps/api/staticmap?center=41.9134699%2C12.471834&zoom=17&size=900x900&language=en&sensor=false&key=AIzaSyBoYjeRtfVI0Jd8Q_9mnflo9i4sOYpShB0&signature=KYBYacXiHaHAsdGpw9rRojqxfyQ" alt="Logo" class="h-10 w-10 rounded-full object-cover">
-                <h1 class="text-2xl font-bold text-gray-800">Taste. Delight. Remember.</h1>
-            </div>
-            <div class="space-x-4">
-                <a href="#about" class="text-gray-600 hover:text-gray-900">About</a>
-                <a href="#contact" class="px-4 py-2 bg-primary text-white rounded-lg hover:bg-red-700">Reserve Your Table Today</a>
-            </div>
-        </nav>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="primary-bg text-white py-8 shadow-md">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-5xl font-bold mb-2">Alimentari Bucchi</h1>
+            <p class="text-xl">Genuine Roman Flavors, Timeless Italian Charm.</p>
+        </div>
     </header>
 
-    <main>
-        <section class="relative h-96 flex items-center justify-center bg-gray-900 text-white">
-            <div class="text-center">
-                <h2 class="text-5xl font-extrabold mb-4">Savor the Moment – Unforgettable Flavors Await</h2>
-                <p class="text-xl text-gray-300">Experience culinary excellence in a modern setting.</p>
-            </div>
-        </section>
+    <!-- About Us Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4 max-w-3xl text-center">
+            <h2 class="text-4xl font-bold primary-text mb-6">About Us</h2>
+            <p class="text-lg leading-relaxed">
+                Established in 1957, Alimentari Bucchi is a beloved Roman deli and grocery, renowned for genuine Italian products and a welcoming, traditional atmosphere. We proudly offer excellent freshly prepared lunch dishes, gourmet sandwiches, and a great selection of wines, inviting you to savor the true taste of Rome.
+            </p>
+        </div>
+    </section>
 
-        <section id="about" class="py-20 bg-white">
-            <div class="container mx-auto px-6">
-                <h3 class="text-3xl font-bold mb-4">About Us</h3>
-                <p class="text-gray-600 leading-relaxed mb-6">Welcome to a culinary haven where passion meets palate. Our chefs craft each dish with locally sourced ingredients, innovative techniques, and a sprinkle of love, delivering a dining experience that feels both familiar and extraordinary. Whether you're joining us for a relaxed lunch, a celebratory dinner, or a quick bite on the go, we promise warm hospitality, vibrant ambiance, and flavors that linger long after the last bite.</p>
-                <div class="flex flex-col sm:flex-row space-y-2 sm:space-y-0 sm:space-x-4">
-                    <a href="#menu" class="px-6 py-3 bg-primary text-white rounded-full font-bold hover:bg-red-700">Explore Our Signature Menu</a>
-                    <a href="#loyalty" class="px-6 py-3 bg-gray-200 text-gray-800 rounded-full font-bold hover:bg-gray-300">Join Our Loyalty Program for Exclusive Perks</a>
+    <!-- Information Section -->
+    <section class="py-16 bg-gray-100">
+        <div class="container mx-auto px-4 grid md:grid-cols-2 gap-12">
+            <div>
+                <h2 class="text-4xl font-bold primary-text mb-6">Our Details</h2>
+                <div class="space-y-4 text-lg">
+                    <p><strong>Address:</strong> Via Giambattista Vico, 46, 00196 Roma RM, Italy</p>
+                    <p><strong>Phone:</strong> 06 320 3596</p>
+                    <p><strong>Rating:</strong> 4.9/5 (51 reviews)</p>
+                    <p><strong>Category:</strong> Grocery Or Supermarket</p>
+                </div>
+                <div class="mt-8">
+                    <h3 class="text-2xl font-semibold primary-text mb-4">Opening Hours</h3>
+                    <ul class="list-disc list-inside space-y-1 text-lg">
+                        <li>Monday: 7:00 AM – 6:00 PM</li>
+                        <li>Tuesday: 7:00 AM – 6:00 PM</li>
+                        <li>Wednesday: 7:00 AM – 6:00 PM</li>
+                        <li>Thursday: 7:00 AM – 6:00 PM</li>
+                        <li>Friday: 7:00 AM – 6:00 PM</li>
+                        <li>Saturday: 8:30 AM – 1:30 PM</li>
+                        <li>Sunday: Closed</li>
+                    </ul>
                 </div>
             </div>
-        </section>
+            <div>
+                <h3 class="text-2xl font-semibold primary-text mb-4">Find Us on the Map</h3>
+                <div class="aspect-w-16 aspect-h-9">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2968.9189390299696!2d12.47183401569486!3d41.91346987921966!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x132f60f98ec93a19%3A0xcef4dcd9a1936435!2sAlimentari%20Bucchi!5e0!3m2!1sen!2sit!4v1678888888888!5m2!1sen!2sit"
+                        width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
 
-        <section id="contact" class="py-20 bg-white">
-            <div class="container mx-auto px-6">
-                <div class="max-w-4xl mx-auto bg-gray-900 rounded-2xl p-12 text-white text-center">
-                    <h3 class="text-4xl font-bold mb-6">Ready to Visit?</h3>
-                    <p class="text-xl mb-8">Contact us to make a reservation or learn more.</p>
-                    <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4">
-                        <a href="tel:+1234567890" class="px-8 py-3 bg-primary text-white rounded-full font-bold hover:bg-red-700">Call Us</a>
-                        <a href="#" class="px-8 py-3 bg-gray-200 text-gray-800 rounded-full font-bold hover:bg-gray-300">Visit Website</a>
+    <!-- Reviews Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold primary-text mb-10 text-center">What Our Customers Say</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md border primary-border">
+                        <div class="flex items-center mb-4">
+                            <div class="text-yellow-500 text-xl">★★★★★</div>
+                            <p class="ml-3 font-semibold">claudio76 //</p>
+                        </div>
+                        <p class="text-gray-700 leading-relaxed mb-4">A historic neighborhood deli with excellent freshly lunch dishes, a great wine selection and a welcoming owner. Fabio's attention to quality and tradition makes every visit a pleasure.</p>
+                        <p class="text-sm text-gray-500">7 months ago</p>
                     </div>
-                </div>
+                
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md border primary-border">
+                        <div class="flex items-center mb-4">
+                            <div class="text-yellow-500 text-xl">★★★★★</div>
+                            <p class="ml-3 font-semibold">Antonio Verga</p>
+                        </div>
+                        <p class="text-gray-700 leading-relaxed mb-4">Superb genuine Italian deli, low prices high quality take out! Test it to believe it!</p>
+                        <p class="text-sm text-gray-500">8 months ago</p>
+                    </div>
+                
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md border primary-border">
+                        <div class="flex items-center mb-4">
+                            <div class="text-yellow-500 text-xl">★★★★★</div>
+                            <p class="ml-3 font-semibold">Teodora Ivkov</p>
+                        </div>
+                        <p class="text-gray-700 leading-relaxed mb-4"></p>
+                        <p class="text-sm text-gray-500">3 years ago</p>
+                    </div>
+                
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md border primary-border">
+                        <div class="flex items-center mb-4">
+                            <div class="text-yellow-500 text-xl">★★★★★</div>
+                            <p class="ml-3 font-semibold">Lukas Fransson</p>
+                        </div>
+                        <p class="text-gray-700 leading-relaxed mb-4">Amazing!
+Both service and food was perfect, I recommend everyone how has the possibility to go there, just do it!!</p>
+                        <p class="text-sm text-gray-500">a month ago</p>
+                    </div>
+                
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-md border primary-border">
+                        <div class="flex items-center mb-4">
+                            <div class="text-yellow-500 text-xl">★★★★★</div>
+                            <p class="ml-3 font-semibold">Noemi P.</p>
+                        </div>
+                        <p class="text-gray-700 leading-relaxed mb-4">An authentic deli, open since 1957, that still retains the charm and authenticity of yesteryear. The wooden shelves display carefully selected products, and the sandwiches, freshly prepared, are always fresh and tasty, in a simple and welcoming atmosphere where you immediately feel at ease.
+If you find yourself near Piazza del Popolo, don't miss the opportunity to step inside: you'll feel like you've stepped back in time.</p>
+                        <p class="text-sm text-gray-500">6 months ago</p>
+                    </div>
+                
             </div>
-        </section>
-    </main>
+        </div>
+    </section>
 
-    <footer class="bg-white border-t border-gray-100 py-12">
-        <div class="container mx-auto px-6 text-center text-gray-500">
-            <p>&copy; 2024 Taste. Delight. Remember. All rights reserved.</p>
+    <!-- Contact Section -->
+    <section class="py-16 bg-gray-100">
+        <div class="container mx-auto px-4 max-w-xl text-center">
+            <h2 class="text-4xl font-bold primary-text mb-6">Contact Us</h2>
+            <p class="text-lg mb-8">Have questions or want to place an order? Reach out to us!</p>
+            <div class="space-y-4 text-lg mb-8">
+                <p><strong>Address:</strong> Via Giambattista Vico, 46, 00196 Roma RM, Italy</p>
+                <p><strong>Phone:</strong> <a href="tel:+39063203596" class="primary-text hover:underline">06 320 3596</a></p>
+            </div>
+            <p class="text-lg">We look forward to hearing from you!</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="primary-bg text-white py-8 mt-12">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2023 Alimentari Bucchi. All rights reserved.</p>
+            <p class="mt-2">Via Giambattista Vico, 46, 00196 Roma RM, Italy</p>
         </div>
     </footer>
 </body>
